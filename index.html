@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Observatório Territorial de Arapiraca — Demonstrativo</title>
+  <meta name="description" content="Demonstrativo da integração entre o Observatório Essencial e a Visão Arapiraca: uma plataforma didática para conhecer a cidade, entender o território e planejar o futuro." />
+  <link rel="icon" href="assets/favicon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet" />
+  <link href="styles.css" rel="stylesheet" />
+</head>
+<body>
+  <div class="app">
+    <header class="topo">
+      <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </button>
+      <div class="marca">
+        <div class="logos">
+          <img src="assets/logo_seduma_prefeitura.png" alt="Prefeitura de Arapiraca – Secretaria de Desenvolvimento Urbano e Meio Ambiente" class="logo-seduma" />
+          <span class="logos-div" aria-hidden="true"></span>
+          <img src="assets/logo_ntgt.png" alt="NTGT – Núcleo Técnico de Gerência Territorial" class="logo-ntgt" />
+        </div>
+        <div class="marca-texto">
+          <div class="marca-titulo">Observatório Territorial de Arapiraca</div>
+          <div class="marca-sub">Conhecer a cidade · Entender o território · Planejar o futuro</div>
+        </div>
+      </div>
+      <span class="selo-demo" title="Versão de demonstração com dados reais dos projetos Observatório Essencial e Visão Arapiraca">Demonstrativo</span>
+    </header>
+
+    <nav class="menu" id="menu" aria-label="Áreas do observatório"></nav>
+
+    <main class="conteudo">
+      <section class="painel" id="painel" aria-live="polite"></section>
+      <section class="mapa-area">
+        <div id="mapa" class="mapa" role="region" aria-label="Mapa de Arapiraca"></div>
+        <div class="mapa-ferramentas">
+          <div class="seg" role="group" aria-label="Mapa de fundo">
+            <button data-fundo="claro" class="ativo">Mapa</button>
+            <button data-fundo="sat">Satélite</button>
+          </div>
+        </div>
+        <div class="legenda" id="legenda" hidden></div>
+        <div class="carregando" id="carregando">Carregando dados da cidade…</div>
+      </section>
+    </main>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <script src="js/graficos.js"></script>
+  <script src="js/analises.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

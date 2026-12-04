@@ -1,0 +1,26 @@
+{
+  "titulo": "Visão Arapiraca: Uma Plataforma Dinâmica para o Planejamento Urbano Baseada no Dynamic World",
+  "autores": ["Amesson Marques da Costa", "Rosa Maria Ângelo de Oliveira Lira"],
+  "evento": "XXII Simpósio Brasileiro de Sensoriamento Remoto (SBSR), Fortaleza, 2027",
+  "doi": "10.5281/zenodo.23343357",
+  "plataforma_original": "https://city-growth-spy.lovable.app",
+  "conferido": false,
+  "nota": "Valores transcritos de uma leitura do PDF revisado. Conferir com o artigo antes de publicar.",
+  "resultados": [
+    { "rotulo": "Área urbana em 2018", "valor": "2.589 ha" },
+    { "rotulo": "Área urbana em 2025", "valor": "3.716 ha" },
+    { "rotulo": "Crescimento nos bairros (2018–2025)", "valor": "43,6%" },
+    { "rotulo": "Exatidão global da classificação", "valor": "88,2%" },
+    { "rotulo": "Exatidão da classe ganho (usuário / produtor)", "valor": "44% / 42%" },
+    { "rotulo": "Expansão na faixa periurbana de 2 km", "valor": "291,7 ha" },
+    { "rotulo": "Direções predominantes", "valor": "Sudeste 24,6% · Noroeste 23,3% · Leste 15,1%" },
+    { "rotulo": "Moran global", "valor": "0,264 (p = 0,003)" }
+  ],
+  "metodo": [
+    "Composições anuais Sentinel-2 e probabilidades do Dynamic World V1 no Google Earth Engine.",
+    "Pixel urbano: probabilidade built ≥ 0,50, built > bare e água < 0,50.",
+    "Regra de persistência temporal mínima de 0,67 para separar expansão real de oscilação da classificação.",
+    "2026 (jan–out) usado apenas para confirmar pixels de 2025, não como ano completo.",
+    "Avaliação de exatidão por amostragem estratificada; erros concentrados em pixels instáveis."
+  ]
+}

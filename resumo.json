@@ -1,0 +1,23 @@
+{
+ "pop_total": 234696.0,
+ "n_setores": 427,
+ "n_bairros": 41,
+ "cob_ubs_15min": 0.7077282409770771,
+ "cob_infantil_10min": 0.5428458961628182,
+ "cob_fund_15min": 0.7010790540089888,
+ "cob_medio_20min": 0.5130789951643461,
+ "cob_ubs_idosos": 0.49781406792450944,
+ "cob_raio_ubs_1km": 0.8168690214629774,
+ "n_cresc_sem_infra": 15,
+ "top_ipt": [
+  "Batingas",
+  "Alazão",
+  "Guaribas",
+  "Canafístula",
+  "Bom Sucesso"
+ ],
+ "n_ubs": 38,
+ "n_escolas": 155,
+ "n_escolas_pub": 106,
+ "data": "2026-12-01"
+}
